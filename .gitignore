@@ -1,0 +1,30 @@
+# ---- dataset  ----
+data/
+*.zip
+W2_Dataset*/
+train/
+test/
+fer_work/
+
+# ---- python / jupyter noise ----
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- heavy artefacts ----
+*.mp4
+*.mov
+*.npz
+checkpoints/
+models/*
+!models/baseline_cnn.pth
+!models/final_model.pth
