@@ -1,4 +1,4 @@
-# ---- dataset  ----
+# ---- dataset ----
 data/
 *.zip
 W2_Dataset*/
@@ -25,6 +25,20 @@ Thumbs.db
 *.mov
 *.npz
 checkpoints/
+ckpts/
+
+# ---- Drive working folders (final artefacts are copied into models/ and results/) ----
+task2_outputs/
+task2_outputs_quick/
+task2b_outputs/
+task2b_outputs_quick/
+
+# ---- live webcam session logs (summaries you need are copied into results/live_analysis/) ----
+session_logs/
+
+# ---- models: ignore everything except the files the submission needs ----
 models/*
 !models/baseline_cnn.pth
 !models/final_model.pth
+!models/final_model_calibrated.pth
+!models/haarcascade_frontalface_default.xml
