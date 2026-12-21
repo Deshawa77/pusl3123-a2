@@ -1,0 +1,7 @@
+metric,estimate,ci95_low,ci95_high,excludes_zero
+Baseline accuracy,0.5691,0.5581,0.5802,-
+Final accuracy,0.6467,0.6358,0.6576,-
+Baseline macro-F1,0.5444,0.5271,0.5611,-
+Final macro-F1,0.6006,0.583,0.6166,-
+Δ accuracy (final - baseline),0.0776,0.0663,0.0885,yes
+Δ macro-F1 (final - baseline),0.0562,0.041,0.0718,yes
